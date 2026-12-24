@@ -7,6 +7,7 @@ use App\Models\RoomType;
 use App\Models\Room;
 use App\Models\Status;
 use Illuminate\Database\Seeder;
+use Illuminate\Support\Facades\Hash;
 
 class DatabaseSeeder extends Seeder
 {
